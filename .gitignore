@@ -1,25 +1,19 @@
-
-###> symfony/framework-bundle ###
 /.env.local
-/.env.local.php
 /.env.*.local
-/config/secrets/prod/prod.decrypt.private.php
-/public/bundles/
 /var/
 /vendor/
-###< symfony/framework-bundle ###
-
-###> phpunit/phpunit ###
-/phpunit.xml
+/node_modules/
+/public/bundles/
+/public/uploads/
+/.docker/
+/bin/
+/config/secrets/
+/phpunit.cache
 .phpunit.result.cache
-###< phpunit/phpunit ###
-
-###> symfony/phpunit-bridge ###
-.phpunit.result.cache
-/phpunit.xml
-###< symfony/phpunit-bridge ###
-
-###> symfony/asset-mapper ###
-/public/assets/
-/assets/vendor/
-###< symfony/asset-mapper ###
+/.phpunit.result.cache
+/.idea/
+/.vscode/
+/nbproject/
+/nbproject/private/
+/*.log
+/.php-cs-fixer.cache
